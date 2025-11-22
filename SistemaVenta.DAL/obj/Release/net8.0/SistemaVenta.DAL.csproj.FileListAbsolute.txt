@@ -1,0 +1,15 @@
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\bin\Release\net8.0\SistemaVenta.DAL.deps.json
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\bin\Release\net8.0\SistemaVenta.DAL.dll
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\bin\Release\net8.0\SistemaVenta.DAL.pdb
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\bin\Release\net8.0\SistemaVenta.Entity.dll
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\bin\Release\net8.0\SistemaVenta.Entity.pdb
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaVenta.DAL.csproj.AssemblyReference.cache
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaVenta.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaVenta.DAL.AssemblyInfoInputs.cache
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaVenta.DAL.AssemblyInfo.cs
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaVenta.DAL.csproj.CoreCompileInputs.cache
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaV.EE7A9206.Up2Date
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaVenta.DAL.dll
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\refint\SistemaVenta.DAL.dll
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\SistemaVenta.DAL.pdb
+C:\Users\jhona\OneDrive\Documentos\Sistema_ventas_Calidad_v_3.0\Sistema_ventas_SerInnova\SolucionSistemaVenta\SistemaVenta.DAL\obj\Release\net8.0\ref\SistemaVenta.DAL.dll
